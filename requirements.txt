@@ -12,7 +12,8 @@ scikit-learn
 joblib
 ccxt
 python-dateutil
-python-3.11.9
+python-3.11.8
 pymongo[srv]
 
 tzdata
+
