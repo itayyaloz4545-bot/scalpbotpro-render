@@ -1,0 +1,17 @@
+urllib3
+requests
+pandas-ta
+pyTelegramBotAPI
+python-binance
+pandas
+numpy
+yfinance
+pymongo
+textblob
+scikit-learn
+joblib
+ccxt
+python-dateutil
+python
+pymongo[srv]
+tzdata
