@@ -46,7 +46,7 @@ def _log_allows(kind: str) -> bool:
     return True
 
 # ===== Bot =====
-TOKEN = os.getenv('TELEGRAM_TOKEN', '7049799927:AAFxdswprJvqFXN-SJp7tEttCVj2xJJlXFU')
+TOKEN = os.getenv('TELEGRAM_TOKEN', '7049799927:AAEcRvTadwjnlch7V6NRIaLJg4WyXjXlApk')
 PARSE_MODE = os.getenv('TELEGRAM_PARSE_MODE', 'MarkdownV2')  # Escape-safe
 SUPPORT_HANDLE = os.getenv('SUPPORT_HANDLE', '@helpforprobot')
 
@@ -1147,4 +1147,5 @@ if __name__ == "__main__":
     if not _acquire_singleton_lock():
         print("Another main_bot instance is already running. Exiting.")
         sys.exit(0)
+
     run_bot()
